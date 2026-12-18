@@ -8,6 +8,7 @@ ideas still to work on
 tuck and untuck based on head position on bike
 better draw distance in VR headset
 
+NOTE Recommend using the tank cam when using the mod
 
 TT3 VR MOD - DEVELOPMENT CHANGELOG
 
